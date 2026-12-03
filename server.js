@@ -9,7 +9,7 @@ if (!process.env.JWT_SECRET) { console.error("JWT_SECRET missing"); process.exit
 if (!process.env.MONGO_URI) { console.error("MONGO_URI missing"); process.exit(1); }
 
 const allowedOrigins = [
-  "https://kenya-premium-surveys.vercel.app",
+  "https://research-254.vercel.app",
   "https://kenyasurveysback.onrender.com",
   "http://localhost:3000",
   "https://online-kash.vercel.app",
